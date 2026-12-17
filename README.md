@@ -1,96 +1,64 @@
-# Monty Python's Chrome Theme
+# The Chrome Theme of Aaargh
 
-## Steps
-...shamefully stolen from [Bonkers About Tech](https://www.bonkersabouttech.com/howto/how-to-change-google-chrome-theme-with-your-own-picture/453).
+A custom Chrome theme inspired by *Monty Python and the Holy Grail*.
 
-**Step 1**  
-Open a new tab in chrome and type "chrome://extensions" into the address bar and hit enter.  
-Then tick the "Developer mode" checkbox in the top right of the window.
+![The theme with vertical tabs](docs/screenshots/preview.png)
 
-**Step 2**  
-Next click the "Pack extension..." button and in the window that pops up, click browse next to the "Extension root directory".  
-In the "Browse For Folder" popup, locate the folder of your theme's extension directory, select it, and then hit OK.
+## Features
 
-**Step 3**  
-In the Pack Extension dialog, hit the "Pack Extension" button.  
-You should then see a dialog saying "Created the following files:".  Hit OK.
+- The Legendary Black Beast of Aaargh guards the bottom of your vertical tabs
+- The Grail shines through the clouds at the end of the toolbar
+- A castle, a monk and a sunset with legs on the new tab page
+- Dark green frame with parchment-coloured text, with images for standard and HiDPI screens
 
-**Step 4**  
-Navigate to the theme's folder and you should see a new file in there now ending in ".crx".  
-Once you've copied Chrome's theme .crx path, go to Chrome and paste it into the address bar and hit Enter. You will then get a popup asking you to add the theme to Chrome, hit "Add theme".
+It only changes how Chrome looks: no scripts and no permissions. The beast is a purely cartoon peril.
 
-## Quotes
-...shamefully stolen from [inews.co.uk](https://inews.co.uk/light-relief/jokes/funniest-monty-python-quotes/).
+## Requirements
 
-“Strange women lying in ponds distributing swords is no basis for a system of government.”
+- Google Chrome on a computer. The theme uses Manifest V3.
+- Vertical tabs, if you want to see the beast: the frame artwork is drawn for the tall side panel.
 
-**Bedevere: “What makes you think she is a witch?”**  
-**Peasant: “She turned me into a newt.”**  
-**Bedevere: “A newt?”**  
-**Peasant: “Well I got better.”**
+## Install
 
-“I am an enchanter. There are some who call me…Tim.”
+```bash
+git clone https://github.com/rafalohmann/the-chrome-theme-of-aaargh.git
+```
 
-**Black Knight: “Tis but a scratch.”**  
-**King Arthur: “A scratch? Your arm’s off!”**
+1. Open `chrome://extensions` and turn on **Developer mode**.
+2. Click **Load unpacked** and select the `the-chrome-theme-of-aaargh` folder.
 
-King Arthur: “Look, you stupid b\*\*\*ard, you’ve got no arms left!”  
-Black Knight: “Yes I have.”  
-King Arthur: “Look!”  
-Black Knight: “It’s just a flesh wound…”
+Keep the folder where it is, because Chrome loads the theme from there.
 
-**Black Knight: “Right, I’ll do you for that!”**  
-**King Arthur: “You’ll what?”**  
-**Black Knight: “Come here!”**  
-**King Arthur: “What are you gonna do, bleed on me?”**  
+### Uninstall
 
-[French soldier to Arthur]: “I fart in your general direction. Your mother was a hamster and your father smelt of elderberries…”
+Run away! Or open `chrome://settings/appearance` and reset the theme to default.
 
-**[Knights who say Ni to Arthur] “You must cut down the mightiest tree in the forest with…a herring!”**
+## Repository layout
 
-“What sad times are these when passing ruffians can say ‘Ni’ at will to old ladies.”
+```
+├── manifest.json         theme colours and images
+├── images/               images the theme uses
+│   ├── frame1x.png, frame2x.png       window frame with the beast
+│   ├── toolbar1x.png, toolbar2x.png   clouds and the Grail
+│   └── sunset.png                     new tab page background
+├── art/                  larger source images for the frame and toolbar
+└── docs/screenshots/     image used in this README
+```
 
-**“Come and see the violence inherent in the system. Help! Help! I’m being repressed!”**
+## Development
 
-“Who’s that then?”  
-“I dunno, must be a king.”  
-“Why?”  
-“He hasn’t got sh\*\* all over him.”  
+After changing `manifest.json` or an image, load the folder again with **Load unpacked**. Chrome writes a `Cached Theme.pak` file into the folder; git ignores it.
 
-**“We’ll not risk another frontal assault. That rabbit’s dynamite.”**
+## Why "Aaargh"?
 
-“Brother Maynard – bring forth the holy hand grenade!”
+It is what the last words of Joseph of Arimathea say, carved in the Cave of Caerbannog. He must have died while theming it.
 
-**“You only killed the bride’s father, you know.”**  
-**“I didn’t mean to.”**  
-**“Didn’t mean to? You put your sword right through his head.”**  
-**“Oh dear… is he all right?”**  
+## License
 
-“Please. This is supposed to be a happy occasion. Let’s not bicker and argue over who killed who…”
+The theme's own files are licensed under the [MIT License](LICENSE). That license does **not** cover Monty Python artwork, characters or other material belonging to its owners.
 
-**[‘Brave’ Sir Robin] “I’ve soiled my armour!”**
+## Legal Notice
 
-[Robin’s minstrel, singing]: “Brave Sir Robin ran away. Bravely ran away away. When danger reared it’s ugly head, he bravely turned his tail and fled. Brave Sir Robin turned about and gallantly he chickened out…”
-
-**“One day, lad, all this will be yours.”**  
-**“What, the curtains?”**
-
-Bridgekeeper: “Stop. Who would cross the Bridge of Death must answer me these questions three, ‘ere the other side he see.”  
-Sir Lancelot: “Ask me the questions, bridgekeeper. I am not afraid.”  
-Bridgekeeper: “What… is your name?”  
-Sir Lancelot: “My name is Sir Lancelot of Camelot.”  
-Bridgekeeper: “What… is your quest?”  
-Sir Lancelot: “To seek the Holy Grail.”  
-Bridgekeeper: “What… is your favourite colour?”  
-Sir Lancelot: “Blue.”  
-Bridgekeeper: “Right. Off you go.”
-
-**Bridgekeeper: “What… is your name?”**  
-**King Arthur: “It is Arthur – King of the Britons.”**  
-**Bridgekeeper: “What… is your quest?”**  
-**King Arthur: “To seek the Holy Grail.**  
-**Bridgekeeper: “What… is the air-speed velocity of an unladen swallow?”**  
-**King Arthur: “What do you mean? An African or a European swallow?”**  
-**Bridgekeeper: “I don’t know that. Aaaaaaaaagh!”**  
-
-“On second thoughts, let us not go to Camelot. It is a silly place.”
+This project is a **fan-made Chrome theme** based on *Monty Python and the Holy Grail*.  
+I do **not** hold any rights over Monty Python, the film, or any related characters or content.  
+The creator of this theme cannot be held liable for any legal or distribution issues regarding the use of these references.

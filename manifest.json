@@ -1,13 +1,90 @@
 {
-  "version": "0.1",
-  "name": "mp theme",
+  "manifest_version": 3,
+  "name": "The Chrome Theme of Aaargh",
+  "version": "2.0.0",
+  "description": "The Black Beast of Aaargh beside your tabs, the Grail in the clouds and a sunset with legs. Inspired by Monty Python.",
   "theme": {
-    "images" : {
-      "theme_ntp_background" : "images/monty-python.jpg"
+    "images": {
+      "theme_frame": {
+        "100": "images/frame1x.png",
+        "200": "images/frame2x.png"
+      },
+      "theme_frame_inactive": {
+        "100": "images/frame1x.png",
+        "200": "images/frame2x.png"
+      },
+      "theme_toolbar": {
+        "100": "images/toolbar1x.png",
+        "200": "images/toolbar2x.png"
+      },
+      "theme_ntp_background": "images/sunset.png"
     },
-    "properties" : {
-      "ntp_background_alignment" : "bottom"
+    "colors": {
+      "frame": [
+        9,
+        37,
+        27
+      ],
+      "frame_inactive": [
+        9,
+        37,
+        27
+      ],
+      "toolbar": [
+        33,
+        65,
+        54
+      ],
+      "tab_text": [
+        255,
+        255,
+        255
+      ],
+      "tab_background_text": [
+        255,
+        244,
+        214
+      ],
+      "bookmark_text": [
+        255,
+        255,
+        255
+      ],
+      "toolbar_button_icon": [
+        255,
+        244,
+        214
+      ],
+      "omnibox_background": [
+        18,
+        38,
+        33
+      ],
+      "omnibox_text": [
+        255,
+        244,
+        214
+      ],
+      "ntp_background": [
+        18,
+        38,
+        33
+      ],
+      "ntp_text": [
+        255,
+        244,
+        214
+      ],
+      "ntp_link": [
+        255,
+        225,
+        152
+      ]
+    },
+    "properties": {
+      "ntp_background_alignment": "center",
+      "ntp_background_repeat": "no-repeat",
+      "ntp_logo_alternate": 1
     }
-  },
-  "manifest_version": 2
+  }
 }
