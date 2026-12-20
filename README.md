@@ -1,31 +1,29 @@
 # The Chrome Theme of Aaargh
 
-A custom Chrome theme inspired by *Monty Python and the Holy Grail*.
+*A Chrome theme, very nearly entirely about* Monty Python and the Holy Grail.
 
-![The theme with vertical tabs](docs/screenshots/preview.png)
+![The theme's artwork in the window, without Chrome's own buttons and tabs](art/mockups/1728x998.jpeg)
 
-## Features
+> [!IMPORTANT]
+> **I have no rights to any of this.** Not the film, not the characters, not the artwork, not the llamas. I made this theme for my own browser, for fun and for no money. It is not official, and nobody connected with Monty Python has approved it or, as far as I know, noticed it. [The slightly more serious version](#who-owns-all-this-not-me) is below.
 
-- The Legendary Black Beast of Aaargh guards the bottom of your vertical tabs
-- The Grail shines through the clouds in the top-right corner of the toolbar
-- Built for your window size, so the Grail and the beast sit where they should
-- A castle, a monk and a sunset with legs on the new tab page
-- Dark green frame with parchment-coloured text, with images for standard and HiDPI screens
+## What is the airspeed velocity of this theme?
 
-It only changes how Chrome looks: no scripts and no permissions. The beast is a purely cartoon peril.
+Zero. It is a set of pictures. It has no scripts, asks for no permissions and wants nothing from you, not even a shrubbery. What you get:
 
-## Requirements
+- **The Black Beast of Aaargh**, living in a cave under your vertical tabs, judging how many you have open
+- **The Holy Grail**, in the top-right corner of the toolbar. You can call off the quest
+- **A new tab page** with a castle, a sun with legs, a giant foot, Arthur and Patsy, some knights, a Black Knight who still has all his limbs, and a rabbit you should not pet
+- **Llamas** in the credits. Those responsible have been sacked
 
-- Google Chrome on a computer. The theme uses Manifest V3.
-- Vertical tabs, if you want to see the beast: the frame artwork is drawn for the tall side panel.
+## Before you set off
 
-## Install
+- Google Chrome on a computer. Coconuts are optional.
+- Vertical tabs, if you want to see the beast. With tabs along the top he stays in his cave.
 
-```bash
-git clone https://github.com/rafalohmann/the-chrome-theme-of-aaargh.git
-```
+## Installing it
 
-1. Pick the folder in `themes/` that matches your maximized Chrome window, or [build one](#other-window-sizes).
+1. Pick the folder in `themes/` that matches your maximized Chrome window. There is one, for 1728x998 (a 16-inch MacBook Pro). Any other size, [build it](#other-window-sizes).
 2. Open `chrome://extensions` and turn on **Developer mode**.
 3. Click **Load unpacked** and select that folder.
 
@@ -33,7 +31,7 @@ Keep the folder where it is, because Chrome loads the theme from there.
 
 ### Other window sizes
 
-Chrome places theme images from the top-left corner of the window and can't anchor them to the right or bottom. Each version is therefore drawn for one window size. In a smaller window the Grail and the beast get cut off.
+Chrome pins theme images to the top-left corner of the window and will not discuss it. So each version is drawn for one window size. In a smaller window the Grail and the beast get cut off, and the beast does not say it's only a flesh wound.
 
 1. Maximize Chrome, open the developer tools console on any page and run `outerWidth + "x" + outerHeight`.
 2. Build that size with [uv](https://docs.astral.sh/uv/), from the repository folder:
@@ -42,40 +40,39 @@ Chrome places theme images from the top-left corner of the window and can't anch
 uv run tools/build.py 1920x1000
 ```
 
-The result goes into `themes/1920x1000`.
+The result goes into `themes/1920x1000`. In short windows some llamas are left out of the credits. They have been told.
 
-### Uninstall
+### Run away!
 
-Run away! Or open `chrome://settings/appearance` and reset the theme to default.
+To uninstall, open `chrome://settings/appearance` and reset the theme to default.
 
-## Repository layout
+## What is in the cave
 
 ```
-├── themes/1728x998/      ready to load: a maximized window on a 16-inch MacBook Pro
-├── theme/                sources for every version
-│   ├── manifest.json     theme colours and images
-│   ├── frame.png         window frame with the beast
-│   ├── toolbar.png       clouds and the Grail
-│   └── sunset.png        new tab page background
-├── tools/build.py        builds themes/<width>x<height>
-├── art/                  larger source images for the frame and toolbar
-└── docs/screenshots/     image used in this README
+├── themes/1728x998/      ready to load
+├── theme/manifest.json   theme colours and image names, copied into every version
+├── tools/build.py        joins the artwork into themes/<width>x<height>
+└── art/
+    ├── parts/            every image the build joins
+    ├── fonts/            Liberation Sans, for the credits in the sidebar
+    └── mockups/          written by the build: the artwork as it sits in the window
 ```
 
-## Development
-
-Edit the files in `theme/`, build again, then load the folder again with **Load unpacked**. Chrome writes a `Cached Theme.pak` file into the folder; git ignores it.
+To change something, edit `art/parts/` or the positions at the top of `tools/build.py`, build again, then load the folder again with **Load unpacked**.
 
 ## Why "Aaargh"?
 
 It is what the last words of Joseph of Arimathea say, carved in the Cave of Caerbannog. He must have died while theming it.
 
-## License
+## Who owns all this? Not me
 
-The theme's own files are licensed under the [MIT License](LICENSE). That license does **not** cover Monty Python artwork, characters or other material belonging to its owners.
+Now for something completely serious.
 
-## Legal Notice
+- *Monty Python and the Holy Grail*, its characters, images, names and jokes belong to their owners. I am not one of them, and I claim no rights to any of it.
+- This is an unofficial fan project for personal use. It is not affiliated with, endorsed by or sponsored by Monty Python or anyone who holds those rights.
+- I can't give you permission to use that material, because it was never mine to give. Please don't sell it or pass it off as official.
+- **If you hold the rights and want something removed**, [open an issue](https://github.com/rafalohmann/the-chrome-theme-of-aaargh/issues) and I will take it down. No duel at the bridge required.
 
-This project is a **fan-made Chrome theme** based on *Monty Python and the Holy Grail*.  
-I do **not** hold any rights over Monty Python, the film, or any related characters or content.  
-The creator of this theme cannot be held liable for any legal or distribution issues regarding the use of these references.
+The [MIT License](LICENSE) covers only what I wrote: the build script, the manifest and this README. It does **not** cover the images in `art/` and `themes/`. The Liberation Sans fonts in `art/fonts/` have their own [SIL Open Font License](art/fonts/LICENSE).
+
+If you like the theme, go and watch the film. It is much better, and it has sound.

@@ -13,22 +13,36 @@
         "100": "images/frame1x.png",
         "200": "images/frame2x.png"
       },
+      "theme_tab_background": "images/tab.png",
       "theme_toolbar": {
         "100": "images/toolbar1x.png",
         "200": "images/toolbar2x.png"
       },
-      "theme_ntp_background": "images/sunset.png"
+      "theme_ntp_background": {
+        "100": "images/sunset1x.png",
+        "200": "images/sunset2x.png"
+      }
     },
     "colors": {
       "frame": [
-        9,
-        37,
-        27
+        0,
+        0,
+        0
       ],
       "frame_inactive": [
-        9,
-        37,
-        27
+        0,
+        0,
+        0
+      ],
+      "background_tab": [
+        0,
+        0,
+        0
+      ],
+      "background_tab_inactive": [
+        0,
+        0,
+        0
       ],
       "toolbar": [
         33,
