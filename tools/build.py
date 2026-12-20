@@ -88,7 +88,7 @@ GRAIL_SCALE = 0.39
 GRAIL_Y = 110  # that centre, from the top of the toolbar image
 GRAIL_FROM_RIGHT = 50  # CSS px from the window width to that centre, in the toolbar image
 CLOUDS_ONLY = 2400  # grail-clouds.jpeg has only clouds left of this column
-TINT = (0.541, 0.597, 0.596)  # darkens the clouds so the white toolbar text stays readable
+TINT = (0.58, 0.58, 0.58)  # darkens the clouds so the white toolbar text stays readable
 GLOW_INNER, GLOW_OUTER = 125, 185  # full brightness inside, fully tinted outside
 
 # Only for the mockup image: where Chrome draws the toolbar image, in CSS px.
